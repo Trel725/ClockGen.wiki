@@ -29,4 +29,4 @@ timB.off_sync(225)
 ```
 Result:
 
-![](../assets/DS4_QuickPrint2.png)
+![](https://github.com/Trel725/ClockGen/wiki//assets/DS4_QuickPrint2.png)
