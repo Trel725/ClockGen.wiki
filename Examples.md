@@ -28,3 +28,5 @@ timA.off_sync(225)
 timB.off_sync(225)
 ```
 Result:
+
+![](../assets/DS4_QuickPrint2.png)
