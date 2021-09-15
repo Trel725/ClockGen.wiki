@@ -28,5 +28,5 @@ timA.off_sync(225)
 timB.off_sync(225)
 ```
 Result:
-
-![](https://github.com/Trel725/ClockGen/wiki//assets/DS4_QuickPrint2.png)
+(timB is on channel 1, timA on channel 3, gp4 on channel 2)
+![](https://github.com/Trel725/ClockGen/wiki//assets/DS4_QuickPrint4.png)
